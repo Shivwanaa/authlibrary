@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "authlibrary"
+  site-url: "https://Shivwanaa.github.io/authlibrary"
+  description: "Library for authentication"
+  repo-branch: main
+  repo-url: "https://github.com/Shivwanaa/authlibrary"
